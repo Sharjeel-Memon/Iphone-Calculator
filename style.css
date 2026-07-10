@@ -1,0 +1,196 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: grey;
+}
+
+.phone{
+    width: 428px;
+    height: 926px;
+    background-color: black;
+    border-radius: 40px;
+    display: grid;
+
+    grid-template-rows: 1fr 3fr 6fr ;
+
+    grid-template-areas: "top"
+                         "display"
+                         "keypad";
+
+    position: relative;
+    
+}
+
+.top-bar{
+    grid-area:top;
+}
+.display{
+    grid-area: display;
+
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;
+    padding: 20px;
+    overflow-x:hidden;
+
+}
+.keypad{
+    grid-area: keypad;
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    grid-template-rows: repeat(5,1fr);
+    padding: 15px;
+    gap:8px;
+    
+}
+
+button{
+    border-radius: 50%;
+    border:1px solid black;
+    font: size 2rem;
+    cursor:pointer;
+
+    transition: all .3s ease;
+
+}
+
+button:active{
+    transform: translateY(3px);
+    box-shadow: none;
+}
+
+
+.operator{
+    background-color: orange;
+}
+
+.zero{
+    grid-column: span 2;
+    border-radius: 200px;
+}
+
+.history{
+    color: orange;
+    cursor: pointer;
+    float:right;
+    background-color: black;
+    padding: 25px;
+
+
+}
+    
+
+.history svg{
+    height: 25px;
+    width: 25px;
+}
+
+
+
+.expression{
+    color: white;
+    font-size:50px;
+}
+
+.result{
+    color: white;
+    font-size:50px;
+}
+
+.history-panel{
+
+    position:absolute;
+
+    top:0;
+    left:0;
+
+    width:100%;
+    height:100%;
+
+    background: rgba(0,0,0,.96);
+
+    border-radius:40px;
+
+    padding:20px 30px;
+
+    opacity:0;
+    pointer-events:none;
+
+    overflow-y:auto;
+
+    transition:.25s;
+
+    z-index:999;
+}
+
+.history-panel.show{
+
+    opacity:1;
+    pointer-events:auto;
+
+}
+
+.history-list{
+
+    display:flex;
+    flex-direction:column;
+    margin-top:70px;
+
+}
+
+.history-item{
+
+    color:white;
+
+    font-size:26px;
+
+    font-family:Arial, Helvetica, sans-serif;
+
+    font-weight:500;
+
+    padding:22px 0;
+
+    border-bottom:1px solid rgba(255,255,255,.25);
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+}
+
+.history-item:last-child{
+
+    border-bottom:none;
+
+}
+
+.close-history{
+
+    position:absolute;
+
+    top:20px;
+    right:25px;
+
+    background:none;
+
+    border:none;
+
+    color:orange;
+
+    font-size:34px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    z-index:101;
+
+}

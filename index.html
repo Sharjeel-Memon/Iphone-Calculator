@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apple Calculator</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="phone">
+
+        <header class="top-bar">
+
+            <button class="history">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-clock" viewBox="0 0 16 16">
+                    <path d="M8 3.5a.5.5 0 0 0-1 0V9a.5.5 0 0 0 .252.434l3.5 2a.5.5 0 0 0 .496-.868L8 8.71z"/>
+                    <path d="M8 16A8 8 0 1 0 8 0a8 8 0 0 0 0 16m7-8A7 7 0 1 1 1 8a7 7 0 0 1 14 0"/>
+                </svg>
+            </button>
+
+        </header>
+
+        <section class="display">
+
+            <h1 class="expression result">0</h1>
+
+        </section>
+
+        <section class="keypad">
+
+            <!-- Controls -->
+            <button class="btn control ac">AC</button>
+            <button class="btn modifier">+/-</button>
+            <button class="btn modifier">%</button>
+            <button class="btn operator">÷</button>
+
+            <!-- Numbers -->
+            <button class="btn number">7</button>
+            <button class="btn number">8</button>
+            <button class="btn number">9</button>
+            <button class="btn operator">×</button>
+
+            <button class="btn number">4</button>
+            <button class="btn number">5</button>
+            <button class="btn number">6</button>
+            <button class="btn operator">-</button>
+
+            <button class="btn number">1</button>
+            <button class="btn number">2</button>
+            <button class="btn number">3</button>
+            <button class="btn operator">+</button>
+
+            <button class="btn number zero">0</button>
+            <button class="btn decimal">.</button>
+            <button class="btn control">=</button>
+
+        </section>
+
+        <section class="history-panel">
+
+            <button class="close-history">✕</button>
+
+            <h2>History</h2>
+
+            <div class="history-list"></div>
+
+        </section>
+       
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
